@@ -1,0 +1,3 @@
+model,roc_auc
+Logistic regression,0.7198
+Gradient boosting,0.7185

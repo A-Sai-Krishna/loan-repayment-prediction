@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+# Keep the raw data out of Git (large file, source has its own terms)
+data/raw/
